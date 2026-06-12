@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Details</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/food-details.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> FoodRoutes
+        </div>
+
+        <div class="nav-center" id="navCenter"></div>
+        <div class="nav-right" id="navRight"></div>
+
+    </nav>
+
+    <!-- Food Details Content -->
+    <section class="food-details-container">
+
+        <div class="food-details-box">
+
+            <div class="top-content">
+
+                <div class="food-image">
+                    <img id="foodImage" src="" alt="">
+                </div>
+
+                <div class="food-info">
+
+                    <div class="food-title-row">
+                        <h1 id="foodName"></h1>
+
+                        <i class="fa-regular fa-heart favourite-btn" id="favouriteBtn"></i>
+                    </div>
+                    
+                    <div class="top-row">
+
+                        <p class="rating">
+                            <i class="fa-solid fa-star"></i> <span id="foodRating"></span>
+                            (<span id="foodTotalRatings"></span>)
+                        </p>
+
+                        <p class="price" id="foodPrice"></p>
+
+                    </div>
+
+                    <div class="address-row">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p class="address" id="foodAddress"></p>
+                    </div>
+
+                    <div class="opening-hours-row">
+                        <i class="fa-regular fa-clock"></i>
+                        <p class="opening-hours">
+                            Opening Hours: <span id="foodOpeningHours"></span>
+                        </p>
+                    </div>
+
+                    <a id="foodGoogleMapsLink" class="googleMapsLink" target="_blank">
+                        View on Google Maps
+                    </a>
+
+                    <div class="tags">
+                        <span id="foodCuisine"></span>
+                        <span id="foodCategory"></span>
+                    </div>
+
+                    <p class="description" id="foodDescription"></p>
+
+                    <button id="cultureBtn" class="culture-btn">
+                        <i class="fa-solid fa-circle-info"></i>
+                        View Cultural Information
+                    </button>
+
+                    <div id="cultureBox" class="culture-box">
+
+                        <h3>Cultural Background</h3>
+
+                        <p id="foodCulturalInfo"></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="review-section">
+
+                <h2>Ratings & Reviews</h2>
+
+                <div class="review-box">
+
+                    <h3>Write a Review</h3>
+
+                    <div class="star-rating" id="starRating">
+                        <i class="fa-solid fa-star" data-value="1"></i>
+                        <i class="fa-solid fa-star" data-value="2"></i>
+                        <i class="fa-solid fa-star" data-value="3"></i>
+                        <i class="fa-solid fa-star" data-value="4"></i>
+                        <i class="fa-solid fa-star" data-value="5"></i>
+                    </div>
+
+                    <textarea placeholder="Share your experience..."></textarea>
+
+                    <button class="submit-review-btn">
+                        Submit Review
+                    </button>
+
+                </div>
+
+                <div id="reviewList"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 FoodRoutes. Discover, Plan, Enjoy.
+    </footer>
+
+<script src="/js/navbar.js"></script>
+<script src="/js/food-details.js"></script>
+
+</body>
+</html>

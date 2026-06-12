@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Analytics Dashboard</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/analytics.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> FoodRoutes
+        </div>
+
+        <div class="nav-center" id="navCenter"></div>
+        <div class="nav-right" id="navRight"></div>
+    </nav>
+
+    <!-- Analytics Content -->
+    <div class="container">
+
+        <div class="header">
+            <h1></i> Food Analytics Dashboard</h1>
+        </div>
+
+        <div class="cards">
+            <div class="card orange">
+                <p>Total Foods</p>
+                <h2>19</h2>
+            </div>
+
+            <div class="card blue">
+                <p>Cuisines</p>
+                <h2>6</h2>
+            </div>
+
+            <div class="card green">
+                <p>Avg Rating</p>
+                <h2>4.5</h2>
+            </div>
+        </div>
+
+        <div class="grid-2">
+
+            <!-- Pie -->
+            <div class="box">
+                <h3>Cuisine Distribution</h3>
+                <canvas id="pieChart" width="350" height="350"></canvas>
+            </div>
+
+            <!-- Bar -->
+            <div class="box">
+                <h3>Foods by Category</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+
+        </div>
+
+        <!-- Filter -->
+        <div class="filter">
+            <span>Show top rated foods from:</span>
+            <button class="btn">Today</button>
+            <button class="btn active">This Week</button>
+        </div>
+
+        <!-- Top Rated Chart -->
+        <div class="section">
+            <h3>Top Rated Foods This Week</h3>
+            <canvas id="topRatedChart" height="100"></canvas>
+        </div>
+
+        <!-- Top Performers -->
+        <div class="section top-performers">
+
+        <h3>Top Performers This Week</h3>
+
+        <div class="performer-list">
+
+            <div class="performer-card">
+                <div class="rank-badge">#1</div>
+
+                <img src="https://images.unsplash.com/photo-1768967032487-b6ef958a017e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyb3RpJTIwY2FuYWklMjBpbmRpYW4lMjBmbGF0YnJlYWR8ZW58MXx8fHwxNzc1OTczOTA0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Roti Canai">
+
+                <div class="info">
+                    <h4>Roti Canai</h4>
+
+                    <p class="meta">
+                        ⭐ 4.8 (8 ratings) · Malaysian · $
+                    </p>
+
+                    <p class="desc">
+                        Flaky, crispy flatbread served with dhal curry and sambal.
+                    </p>
+                </div>
+            </div>
+
+            <div class="performer-card">
+                <div class="rank-badge">#2</div>
+
+                <img src="https://images.unsplash.com/photo-1756133570715-1b931bfb4482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxuYXNpJTIwbGVtYWslMjBtYWxheXNpYW4lMjBmb29kfGVufDF8fHx8MTc3NTk3MzkwM3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Nasi Lemak">
+
+                <div class="info">
+                    <h4>Nasi Lemak</h4>
+
+                    <p class="meta">
+                        ⭐ 4.7 (3 ratings) · Malaysian · $
+                    </p>
+
+                    <p class="desc">
+                        Fragrant coconut rice served with sambal, fried anchovies, peanuts, and egg.
+                    </p>
+                </div>
+            </div>
+
+            <div class="performer-card">
+                <div class="rank-badge">#3</div>
+
+                <img src="https://images.unsplash.com/photo-1749640566096-5d8098d452b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoYWluYW5lc2UlMjBjaGlja2VuJTIwcmljZXxlbnwxfHx8fDE3NzU5NzM5MDR8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Hainanese Chicken Rice">
+
+                <div class="info">
+                    <h4>Hainanese Chicken Rice</h4>
+
+                    <p class="meta">
+                        ⭐ 4.0 (3 ratings) · Malaysian · $$
+                    </p>
+
+                    <p class="desc">
+                        Tender chicken served with fragrant rice and sauces.
+                    </p>
+                </div>
+            </div>
+
+            <div class="performer-card">
+                <div class="rank-badge">#4</div>
+
+                <img src="https://images.unsplash.com/photo-1634850034923-31cda5d080f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidWJibGUlMjB0ZWElMjB0YWl3YW5lc2V8ZW58MXx8fHwxNzc1OTc0MjgzfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Bubble Tea">
+
+                <div class="info">
+                    <h4>Bubble Tea</h4>
+
+                    <p class="meta">
+                        ⭐ 3.5 (2 ratings) · Taiwanese · $
+                    </p>
+
+                    <p class="desc">
+                        Milk tea with chewy tapioca pearls.
+                    </p>
+                </div>
+            </div>
+
+            <div class="performer-card">
+                <div class="rank-badge">#5</div>
+
+                <img src="https://images.unsplash.com/photo-1696385793104-745d4dd65c5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzYXRheSUyMHNrZXdlcnMlMjBtYWxheXNpYW58ZW58MXx8fHwxNzc1OTczOTA1fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Satay">
+
+                <div class="info">
+                    <h4>Satay</h4>
+
+                    <p class="meta">
+                        ⭐ 3.3 (ratings) · Malaysian · $
+                    </p>
+
+                    <p class="desc">
+                        Grilled skewered meat served with peanut sauce.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+</div>
+
+    </div>
+
+<script>
+    // Pie Chart
+    new Chart(document.getElementById("pieChart"), {
+        type: "pie",
+        data: {
+            labels: ["Malaysian", "Japanese", "Korean", "Thai", "Chinese", "Taiwanese"],
+            datasets: [{
+                data: [58, 11, 11, 11, 5, 5]
+            }]
+        },
+        options: {
+            responsive: false
+        }
+    });
+
+    // Bar Chart
+    new Chart(document.getElementById("barChart"), {
+        type: "bar",
+        data: {
+            labels: ["Breakfast", "Lunch", "Dinner", "Snack"],
+            datasets: [{
+                label: "Number of Foods",
+                data: [4, 7, 6, 2]
+            }]
+        }
+    });
+
+    new Chart(document.getElementById("topRatedChart"), {
+        type: "bar",
+        data: {
+            labels: [
+                "Roti Canai",
+                "Nasi Lemak",
+                "Hainanese Chicken",
+                "Bubble Tea",
+                "Satay"
+            ],
+            datasets: [{
+                label: "Rating",
+                data: [4.8, 4.7, 4.0, 3.5, 3.3]
+            }]
+        },
+        options: {
+            indexAxis: "y", 
+            responsive: true,
+            scales: {
+                x: {
+                    min: 0,
+                    max: 5
+                }
+            }
+        }
+    });
+
+</script>
+
+<!-- FOOTER -->
+    <footer>
+        © 2026 FoodRoutes. Discover, Plan, Enjoy.
+    </footer>
+
+<script src="/js/navbar.js"></script>
+
+</body>
+</html>

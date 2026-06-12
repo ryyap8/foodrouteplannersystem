@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Food Route</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/routes.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i> FoodRoutes
+        </div>
+
+        <div class="nav-center" id="navCenter"></div>
+        <div class="nav-right" id="navRight"></div>
+    </nav>
+
+    <!-- Routes Content -->
+    <section class="section header">
+        <h1></i> Plan Your Food Route</h1>
+        <p>Create your perfect food journey! Plan your own route by selecting foods for breakfast, lunch, and dinner, or let our system recommend the best route based on your preferences.</p>
+    </section>
+
+    <section class="section container">
+
+        <div class="card">
+            <div class="card-icon route-user-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <h2>User-Planned Route</h2>
+            <p>Take control and create your own custom food route. Choose exactly what you want for breakfast, lunch and dinner.</p>
+
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Select your own breakfast spot</li>
+                <li><i class="fa-solid fa-check"></i> Choose your lunch destination</li>
+                <li><i class="fa-solid fa-check"></i> Pick your dinner location</li>
+                <li><i class="fa-solid fa-check"></i> Save and view your route</li>
+            </ul>
+
+            <button class="btn btn-blue">Create My Route</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon ai-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h2>System-Generated Route</h2>
+            <p>Let our intelligent system create the perfect route for you based on location, budget, ratings, and popularity.</p>
+
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Filter by location</li>
+                <li><i class="fa-solid fa-check"></i> Set your budget preferences</li>
+                <li><i class="fa-solid fa-check"></i> Consider ratings and popularity</li>
+                <li><i class="fa-solid fa-check"></i> Get optimal recommendations</li>
+            </ul>
+
+            <button class="btn btn-orange">Generate Smart Route</button>
+        </div>
+
+    </section>
+
+    <section class="section saved">
+
+        <div class="saved-header">
+            <h2>My Saved Routes</h2>
+            <a href="#">View All</a>
+        </div>
+
+        <div class="empty-box">
+            Start planning routes to see them here
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 FoodRoutes. Discover, Plan, Enjoy.
+    </footer>
+
+    <script src="/js/navbar.js"></script>
+
+</body>
+</html>

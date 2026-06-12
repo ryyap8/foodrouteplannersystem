@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodRoutes</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>  FoodRoutes
+        </div>
+
+        <div class="nav-center" id="navCenter">
+
+            <a href="#">
+            <i class="fa-solid fa-bowl-food"></i>
+            Discover Foods
+            </a>
+
+            <a href="#">
+            <i class="fa-solid fa-chart-line"></i>
+            Analytics
+            </a>
+
+            </div>
+
+            <div class="nav-right" id="navRight">
+
+            <a href="login.html">
+            Login
+            </a>
+
+            <button onclick="window.location='register.html'">
+            Register
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- Discover Foods Content -->
+    <section class="container">
+
+        <h1>Discover Foods</h1>
+
+        <div class="filter-box">
+            
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search foods, places..."
+                >
+
+            <select id="cuisineFilter">
+                <option value="">All Cuisines</option>
+                <option value="Malaysian">Malaysian</option>
+                <option value="Japanese">Japanese</option>
+                <option value="Korean">Korean</option>
+                <option value="Thai">Thai</option>
+                <option value="Taiwanese">Taiwanese</option>
+                <option value="Chinese">Chinese</option>
+            </select>
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="Lunch">Lunch</option>
+                <option value="Dinner">Dinner</option>
+                <option value="Snack">Snack</option>
+            </select>
+
+            <select id="priceFilter">
+                <option value="">All Prices</option>
+                <option value="$">$ (RM5-15)</option>
+                <option value="$$">$$ (RM15-35)</option>
+                <option value="$$$">$$$ (RM35-70)</option>
+                <option value="$$$$">$$$$ (RM70-150)</option>
+            </select>
+
+            <button id="resetFilters" class="reset-btn">
+                Reset
+            </button>
+
+        </div>
+
+        <p id="foodCount" class="food-count"></p>
+
+        <div id="foodContainer" class="food-grid"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 FoodRoutes. Discover, Plan, Enjoy.
+    </footer>
+
+    <script src="/js/script.js"></script>
+    <script src="/js/navbar.js"></script>
+    
+</body>
+
+</html>
